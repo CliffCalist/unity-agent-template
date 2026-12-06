@@ -47,7 +47,8 @@ Assets/_Project/Docs/
 - Use the [Google developer documentation style guide](https://developers.google.com/style), starting with its [highlights](https://developers.google.com/style/highlights). Do not apply Google product-specific rules. If rules conflict, project conventions take precedence over Google's recommendations.
 - Document and section titles must identify their topic or task.
 - Add a linked table of contents at the beginning of every document and update it when headings change.
-- Use Markdown with relative file and image links.
+- Use Markdown. Use relative links to navigate between documents and their sections, and relative paths for embedded images.
+- Specify the location of prefabs, scenes, ScriptableObjects, and other project files as a text path from the project root, formatted as `inline code`, without a hyperlink. If only the asset's name matters, the full path is not needed.
 - Explain system responsibilities and observable results in language familiar to the reader. Describe system behavior at the gameplay level; include implementation details only when needed to understand that behavior.
 - Use lists for conditions, consequences, exceptions, alternatives, and other distinct items that are easier to read individually than in a paragraph. Use numbered lists for sequential actions.
 - Use the same term for the same concept throughout the documentation.
