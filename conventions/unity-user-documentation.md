@@ -52,7 +52,7 @@ Assets/_Project/Docs/
 - Explain system responsibilities and observable results in language familiar to the reader. Describe system behavior at the gameplay level; include implementation details only when needed to understand that behavior.
 - Use lists for conditions, consequences, exceptions, alternatives, and other distinct items that are easier to read individually than in a paragraph. Use numbered lists for sequential actions.
 - Use the same term for the same concept throughout the documentation.
-- Use field, group, button, and other element labels exactly as displayed in the Inspector.
+- Use interface element labels exactly as displayed in the Unity Editor. In text, lists, and tables, format the names of fields, groups, buttons, menu items, dropdown values, objects, components, and assets as `inline code`. No additional formatting is needed in headings. Also format file and folder paths as `inline code`.
 - If a term needs an explanation, explain it before using it in subsequent explanations. Highlight the term in **bold** in its definition.
 
 ## Documentation types
@@ -118,7 +118,7 @@ Describe Inspector fields and buttons in separate tables.
   - For numeric fields, explain the effect of increasing or decreasing the value if it is not obvious from the definition, especially for coefficients, multipliers, and sensitivity settings.
   - State units or scale if the value could otherwise be interpreted ambiguously.
   - For enums, list the available values after the field's purpose in the `Description` cell and explain the behavior for each value.
-  - Start each enum option on a new line using `<br>` and the `•` marker, and highlight its Inspector label in bold: `<br>• **Automatic** — the system selects the target automatically.`
+  - Start each enum option on a new line using `<br>` and the `•` marker, and format its Inspector label as `inline code`: ``<br>• `Automatic` — the system selects the target automatically.``
   - Include an expandable field of a serialized type in the table with a brief description of its purpose.
   - Describe nested fields in a separate `Field` / `Description` table in a subsection named after the parent field's Inspector label, placed after the parent table. Repeat this structure for further nesting levels.
 - **Button table:**
