@@ -18,14 +18,14 @@ Documentation helps readers understand system behavior, configure systems, and c
 - Group documents into folders by topic, such as `Docs/Player/`. When needed, divide topics into subtopics in nested folders, such as `Docs/Player/Movement/`.
 - Keep images in the `_Images/` folder of the corresponding topic or subtopic, such as `Docs/Player/Movement/_Images/`.
 - Follow the general [project organization](unity-project-organization.md) rules for file and folder names.
-- Name documentation files using `DOC_Topic[_Subtopic]_DocType[_Context].md`. Square brackets mark optional segments and are not part of the name.
+- Name documentation files using `DOC_Topic_DocType[_Subtopic][_Context].md`. Square brackets mark optional segments and are not part of the name.
 
 | Segment | Meaning |
 | --- | --- |
 | `DOC` | Documentation prefix |
 | `Topic` | Main topic |
-| `Subtopic` | Subtopic; multiple segments separated by `_` when needed |
 | `DocType` | `Manual` or `Reference` |
+| `Subtopic` | Subtopic; multiple segments separated by `_` when needed |
 | `Context` | Manual task or clarification of the reference content |
 
 Example:
@@ -36,8 +36,8 @@ Assets/_Project/Docs/
     DOC_Player_Manual_CreateCharacter.md
     DOC_Player_Reference.md
     Movement/
-      DOC_Player_Movement_Manual_ConfigureJump.md
-      DOC_Player_Movement_Reference.md
+      DOC_Player_Manual_Movement_ConfigureJump.md
+      DOC_Player_Reference_Movement.md
       _Images/
 ```
 
