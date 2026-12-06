@@ -1,0 +1,126 @@
+# Project documentation
+
+- [Purpose and audience](#purpose-and-audience)
+- [File organization](#file-organization)
+- [Writing and formatting](#writing-and-formatting)
+- [Documentation types](#documentation-types)
+  - [Manual](#manual)
+  - [System reference](#system-reference)
+    - [Tables](#tables)
+
+## Purpose and audience
+
+Documentation helps readers understand system behavior, configure systems, and complete tasks in the Unity Editor. It is intended for readers who work with the Editor but do not necessarily read code.
+
+## File organization
+
+- Keep all project documentation in `Assets/_Project/Docs/`.
+- Group documents into folders by topic, such as `Docs/Player/`. When needed, divide topics into subtopics in nested folders, such as `Docs/Player/Movement/`.
+- Keep images in the `_Images/` folder of the corresponding topic or subtopic, such as `Docs/Player/Movement/_Images/`.
+- Follow the general [project organization](unity-project-organization.md) rules for file and folder names.
+- Name documentation files using `DOC_Topic[_Subtopic]_DocType[_Context].md`. Square brackets mark optional segments and are not part of the name.
+
+| Segment | Meaning |
+| --- | --- |
+| `DOC` | Documentation prefix |
+| `Topic` | Main topic |
+| `Subtopic` | Subtopic; multiple segments separated by `_` when needed |
+| `DocType` | `Manual` or `Reference` |
+| `Context` | Manual task or clarification of the reference content |
+
+Example:
+
+```text
+Assets/_Project/Docs/
+  Player/
+    DOC_Player_Manual_CreateCharacter.md
+    DOC_Player_Reference.md
+    Movement/
+      DOC_Player_Movement_Manual_ConfigureJump.md
+      DOC_Player_Movement_Reference.md
+      _Images/
+```
+
+## Writing and formatting
+
+- Before writing or changing a document, check the behavior being described against the current code.
+- Use the [Google developer documentation style guide](https://developers.google.com/style), starting with its [highlights](https://developers.google.com/style/highlights). Do not apply Google product-specific rules. If rules conflict, project conventions take precedence over Google's recommendations.
+- Document and section titles must identify their topic or task.
+- Add a linked table of contents at the beginning of every document and update it when headings change.
+- Use Markdown with relative file and image links.
+- Explain system responsibilities and observable results in language familiar to the reader. Describe system behavior at the gameplay level; include implementation details only when needed to understand that behavior.
+- Use lists for conditions, consequences, exceptions, alternatives, and other distinct items that are easier to read individually than in a paragraph. Use numbered lists for sequential actions.
+- Use the same term for the same concept throughout the documentation.
+- Use field, group, button, and other element labels exactly as displayed in the Inspector.
+- If a term needs an explanation, explain it before using it in subsequent explanations. Highlight the term in **bold** in its definition.
+
+## Documentation types
+
+The outlines below show content order and hierarchy, not mandatory section titles. Include parts marked with "if" when the stated conditions apply; do not include the markers in the document.
+
+### Manual
+
+A manual introduces a system through a specific task. It guides the reader step by step from a defined starting state to the final result.
+
+```text
+Manual title
+Brief description of the goal and final result
+Table of contents
+
+[If preparation is required] What is needed to begin
+
+Completing the task
+├─ If the task has one stage:
+│  └─ Numbered list of actions
+└─ If the task has several meaningful stages:
+   └─ A section for each stage
+      └─ Numbered list of actions
+```
+
+- Guide the reader through one chosen scenario without branching the steps into numerous "if" conditions and alternative approaches.
+- Explain the purpose of the current action and the expected result. Leave detailed explanations of operating principles and all settings to the reference.
+- Provide enough information to complete the scenario without requiring the reader to consult the reference or switch between other manuals.
+
+### System reference
+
+A system reference explains how a system works and its available settings and actions, helping readers understand the system or find the description of an individual element.
+
+```text
+Reference title
+Brief description of the system and its purpose
+Table of contents
+
+[If subsequent sections rely on shared principles or concepts]
+Explain them
+
+Describe Inspector elements in their displayed order
+[If there are groups — divide into subsections using their names]
+├─ [If elements rely on principles or concepts not yet explained]
+│  Explain them
+├─ Table of fields and other elements
+└─ [If there are buttons] Table of buttons
+```
+
+- If there are groups, repeat this structure in each subsection; otherwise, use it without subdivision. Use nested subsections for nested Inspector groups.
+- Within the system being described, cover visible Inspector elements: fields, lists, buttons, indicators, and other controls.
+- Explain what each element means and the result of changing or using it.
+- Use a spatial diagram when it helps explain directions, angles, relative positions, or object movement. Create one if no suitable diagram exists. Place the diagram immediately before its explanation, and place both before the descriptions of Inspector elements that depend on it. In the explanation, define the labels and describe the relationships shown, using the same names as in the diagram.
+
+#### Tables
+
+Describe Inspector fields and buttons in separate tables.
+
+- **Field table:**
+  - Use the columns `Field` and `Description`.
+  - In `Field`, use the exact element label from the Inspector.
+  - In `Description`, explain the field's purpose.
+  - For numeric fields, explain the effect of increasing or decreasing the value if it is not obvious from the definition, especially for coefficients, multipliers, and sensitivity settings.
+  - State units or scale if the value could otherwise be interpreted ambiguously.
+  - For enums, list the available values after the field's purpose in the `Description` cell and explain the behavior for each value.
+  - Start each enum option on a new line using `<br>` and the `•` marker, and highlight its Inspector label in bold: `<br>• **Automatic** — the system selects the target automatically.`
+  - Include an expandable field of a serialized type in the table with a brief description of its purpose.
+  - Describe nested fields in a separate `Field` / `Description` table in a subsection named after the parent field's Inspector label, placed after the parent table. Repeat this structure for further nesting levels.
+- **Button table:**
+  - Use the columns `Button` and `Description`.
+  - In `Button`, use the exact button label from the Inspector.
+  - In `Description`, explain the action and result of pressing the button.
