@@ -61,14 +61,12 @@ The outlines below show content order and hierarchy, not mandatory section title
 
 ### Tutorial
 
-A tutorial introduces a system through a specific task. It guides the reader step by step from a defined starting state to the final result.
+A tutorial introduces the reader to a particular system capability through a practical task. It helps the reader understand the purpose of the parts involved, their relationships, and where to find the main settings, and leads to a clear practical result.
 
 ```text
 Tutorial title
 Brief description of the goal and final result
 Table of contents
-
-[If preparation is required] What is needed to begin
 
 Completing the task
 ├─ If the task has one stage:
@@ -78,9 +76,12 @@ Completing the task
       └─ Numbered list of actions
 ```
 
+- Define the tutorial's scope by its learning goal. Do not try to cover every system capability and its functions; separate tutorials may address different learning goals.
+- Do not include a separate description of the starting state or a preparation section. Introduce the required assets, tools, and their locations directly in the steps where they are used.
 - Guide the reader through one chosen scenario without branching the steps into numerous "if" conditions and alternative approaches.
 - Explain the purpose of the current action and the expected result. Leave detailed explanations of operating principles and all settings to the reference.
-- Provide enough information to complete the scenario without requiring the reader to consult the reference or switch between other tutorials.
+- Provide all actions and explanations needed to achieve the learning goal without requiring the reader to consult the reference. Do not require completing other tutorials before or during this one. Repeat brief explanations and necessary actions in the current document when needed.
+- Check that the tutorial is complete: can the reader achieve the stated result while remaining in this document?
 
 ### System reference
 
