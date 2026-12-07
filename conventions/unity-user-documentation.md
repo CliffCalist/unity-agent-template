@@ -112,16 +112,17 @@ Describe Inspector elements in their displayed order
 Describe Inspector fields and buttons in separate tables.
 
 - **Field table:**
-  - Use the columns `Field` and `Description`.
-  - In `Field`, use the exact element label from the Inspector.
-  - In `Description`, explain the field's purpose.
-  - For numeric fields, explain the effect of increasing or decreasing the value if it is not obvious from the definition, especially for coefficients, multipliers, and sensitivity settings.
+  - Use the columns:
+    - In the `Field` cell, use the exact element label from the Inspector.
+    - In the `Description` cell, explain the field's purpose.
   - State units or scale if the value could otherwise be interpreted ambiguously.
-  - For enums, list the available values after the field's purpose in the `Description` cell and explain the behavior for each value.
-  - Start each enum option on a new line using `<br>` and the `•` marker, and format its Inspector label as `inline code`: ``<br>• `Automatic` — the system selects the target automatically.``
+  - For numeric fields, explain the effect of increasing or decreasing the value if it is not obvious from the definition, especially for coefficients, multipliers, and sensitivity settings.
+  - For enums:
+    - In the `Description` cell, list the available values after the field's purpose and explain the behavior for each value.
+    - Start each enum option on a new line using `<br>` and the `•` marker, and format its Inspector label as `inline code`: ``<br>• `Automatic` — the system selects the target automatically.``
   - Include an expandable field of a serialized type in the table with a brief description of its purpose.
   - Describe nested fields in a separate `Field` / `Description` table in a subsection named after the parent field's Inspector label, placed after the parent table. Repeat this structure for further nesting levels.
 - **Button table:**
-  - Use the columns `Button` and `Description`.
-  - In `Button`, use the exact button label from the Inspector.
-  - In `Description`, explain the action and result of pressing the button.
+  - Use the columns:
+    - In the `Button` cell, use the exact button label from the Inspector.
+    - In the `Description` cell, explain the action and result of pressing the button.
