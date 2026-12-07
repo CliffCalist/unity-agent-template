@@ -50,4 +50,4 @@ Use the `MAJOR.MINOR.PATCH` format:
 | [Asset migration](conventions/unity-asset-migration.md) | Renaming and moving existing assets to follow the project organization rules. |
 | [C# code style](conventions/unity-csharp-conventions.md) | Naming, attributes, member order, semantic grouping, and Unity lifecycle methods. |
 | [Localization](conventions/unity-localization.md) | Collection organization, key naming, translation preparation, and localization usage in code. |
-| [Project documentation](conventions/unity-user-documentation.md) | Structure and formatting of manuals and system references for Unity Editor users. |
+| [Project documentation](conventions/unity-user-documentation.md) | Structure and formatting of tutorials and system references for Unity Editor users. |

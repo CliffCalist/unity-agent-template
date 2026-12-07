@@ -6,7 +6,7 @@ Before analysis or changes, read the conventions relevant to the task:
 - [Unity Asset Migration](conventions/unity-asset-migration.md) — for bringing existing assets into compliance with the file organization convention. Apply both conventions together.
 - [C# Code Style for Unity](conventions/unity-csharp-conventions.md) — for writing, changing, and organizing C# scripts.
 - [Unity Localization](conventions/unity-localization.md) — for collections, entries, translations, and using Unity Localization in code.
-- [Project Documentation](conventions/unity-user-documentation.md) — for creating and updating manuals and system references.
+- [Project Documentation](conventions/unity-user-documentation.md) — for creating and updating tutorials and system references.
 
 During work:
 
