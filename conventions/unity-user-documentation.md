@@ -84,7 +84,7 @@ Completing the task
 
 ### System reference
 
-A system reference explains how a system works and its available settings and actions, helping readers understand the system or find the description of an individual element.
+A system reference is a self-contained description of how a system works and its available settings and actions within a defined topic. It helps readers understand the system or find the description of an individual element without following preparatory instructions.
 
 ```text
 Reference title
@@ -102,6 +102,7 @@ Describe Inspector elements in their displayed order
 └─ [If there are buttons] Table of buttons
 ```
 
+- Do not include preparatory steps, step-by-step instructions, or links to manuals. Describe requirements and dependencies as properties of the system; you may link to references for related systems for more detailed explanations.
 - If there are groups, repeat this structure in each subsection; otherwise, use it without subdivision. Use nested subsections for nested Inspector groups.
 - Within the system being described, cover visible Inspector elements: fields, lists, buttons, indicators, and other controls.
 - Explain what each element means and the result of changing or using it.
