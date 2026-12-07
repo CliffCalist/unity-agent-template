@@ -4,7 +4,7 @@
 - [File organization](#file-organization)
 - [Writing and formatting](#writing-and-formatting)
 - [Documentation types](#documentation-types)
-  - [Manual](#manual)
+  - [Tutorial](#tutorial)
   - [System reference](#system-reference)
     - [Tables](#tables)
 
@@ -24,19 +24,19 @@ Documentation helps readers understand system behavior, configure systems, and c
 | --- | --- |
 | `DOC` | Documentation prefix |
 | `Topic` | Main topic |
-| `DocType` | `Manual` or `Reference` |
+| `DocType` | `Tutorial` or `Reference` |
 | `Subtopic` | Subtopic; multiple segments separated by `_` when needed |
-| `Context` | Manual task or clarification of the reference content |
+| `Context` | Tutorial task or clarification of the reference content |
 
 Example:
 
 ```text
 Assets/_Project/Docs/
   Player/
-    DOC_Player_Manual_CreateCharacter.md
+    DOC_Player_Tutorial_CreateCharacter.md
     DOC_Player_Reference.md
     Movement/
-      DOC_Player_Manual_Movement_ConfigureJump.md
+      DOC_Player_Tutorial_Movement_ConfigureJump.md
       DOC_Player_Reference_Movement.md
       _Images/
 ```
@@ -59,12 +59,12 @@ Assets/_Project/Docs/
 
 The outlines below show content order and hierarchy, not mandatory section titles. Include parts marked with "if" when the stated conditions apply; do not include the markers in the document.
 
-### Manual
+### Tutorial
 
-A manual introduces a system through a specific task. It guides the reader step by step from a defined starting state to the final result.
+A tutorial introduces a system through a specific task. It guides the reader step by step from a defined starting state to the final result.
 
 ```text
-Manual title
+Tutorial title
 Brief description of the goal and final result
 Table of contents
 
@@ -80,7 +80,7 @@ Completing the task
 
 - Guide the reader through one chosen scenario without branching the steps into numerous "if" conditions and alternative approaches.
 - Explain the purpose of the current action and the expected result. Leave detailed explanations of operating principles and all settings to the reference.
-- Provide enough information to complete the scenario without requiring the reader to consult the reference or switch between other manuals.
+- Provide enough information to complete the scenario without requiring the reader to consult the reference or switch between other tutorials.
 
 ### System reference
 
@@ -102,7 +102,7 @@ Describe Inspector elements in their displayed order
 └─ [If there are buttons] Table of buttons
 ```
 
-- Do not include preparatory steps, step-by-step instructions, or links to manuals. Describe requirements and dependencies as properties of the system; you may link to references for related systems for more detailed explanations.
+- Do not include preparatory steps, step-by-step instructions, or links to tutorials. Describe requirements and dependencies as properties of the system; you may link to references for related systems for more detailed explanations.
 - If there are groups, repeat this structure in each subsection; otherwise, use it without subdivision. Use nested subsections for nested Inspector groups.
 - Within the system being described, cover visible Inspector elements: fields, lists, buttons, indicators, and other controls.
 - Explain what each element means and the result of changing or using it.
