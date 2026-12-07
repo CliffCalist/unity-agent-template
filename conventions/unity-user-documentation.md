@@ -5,6 +5,7 @@
 - [Writing and formatting](#writing-and-formatting)
 - [Documentation types](#documentation-types)
   - [Tutorial](#tutorial)
+    - [Screenshots](#screenshots)
   - [System reference](#system-reference)
     - [Tables](#tables)
 
@@ -82,6 +83,15 @@ Completing the task
 - Explain the purpose of the current action and the expected result. Leave detailed explanations of operating principles and all settings to the reference.
 - Provide all actions and explanations needed to achieve the learning goal without requiring the reader to consult the reference. Do not require completing other tutorials before or during this one. Repeat brief explanations and necessary actions in the current document when needed.
 - Check that the tutorial is complete: can the reader achieve the stated result while remaining in this document?
+- Use screenshots where they help readers find interface elements, understand an action, or verify a result.
+
+#### Screenshots
+
+- Place screenshots next to the relevant steps. Explain in the text what readers should look for.
+- If the required images are missing, leave placeholders in the draft describing what should be shown.
+- After preparing the draft, provide the author with a list of required screenshots. For each screenshot, specify its location in the document, the required content, and the Editor state.
+- Help the author prepare the required Editor state. When needed, work through the relevant steps together, preparing each screenshot in sequence.
+- Once the images are available, replace the placeholders with them and check that the text matches the interface shown.
 
 ### System reference
 
